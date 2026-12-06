@@ -5,6 +5,20 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.4.12] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.4.11, each with green checks:
+
+- chore(deps): bump the npm group across 1 directory with 10 updates (#125)
+- ci(dependabot): monatlich und gruppiert (#132)
+- chore(ci): bump the actions group across 1 directory with 6 updates (#135)
+- chore(deps): bump the cargo group with 8 updates (#133)
+- chore(deps): bump lopdf from 0.45.0 to 0.47.0 (#134)
+
+---
+
 ## [1.4.11] - 2026-12-05
 
 ### Fixed
